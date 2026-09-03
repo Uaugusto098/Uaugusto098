@@ -8,7 +8,9 @@
 
 ## 🚀 Sobre Mim
 
-<em>Estudos focados atualmente em desenvolvimento BackEnd, lógica de programação, aplicações desktop e em busca de aprender novas tecnologias.Gosto de expressar minhas ideias em código utilizando Java e Python, tenho experiências em outras tecnologias como C#, C, HTML, CSS e JavaScript.Busco estágio para ter a programação cada vez mais presente na minha rotina para me aprimorar profissionalmente.<em>
+<em>Desenvolvedor de software com atuação prática em aplicações Android nativas (Kotlin e Jetpack Compose), automações desktop em
+Python e integrações em rede via protocolos UDP/OSC. Experiência no ciclo completo de entrega como levantamento de requisitos,
+desenvolvimento, testes em ambiente real e implantação em campo. Estudante de Análise e Desenvolvimento de Sistemas na FATEC.<em>
 
 ---
 
