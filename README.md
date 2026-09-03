@@ -17,9 +17,9 @@ desenvolvimento, testes em ambiente real e implantação em campo. Estudante de 
 ## 🛠️ Stacks
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,c,cs" width=300 />
+  <img src="https://skillicons.dev/icons?i=java,python,kotlin" width=300 />
   <br><br>
-  <img src="https://skillicons.dev/icons?i=git,eclipse,vscode,dotnet" width=300 />
+  <img src="https://skillicons.dev/icons?i=git,eclipse,vscode,androidstudio" width=300 />
 </p>
 
 
